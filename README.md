@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Ahosan Habib 👋
 
-<!--
-**ahosanhabiblikhon/ahosanhabiblikhon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 BSc in Biotechnology & Genetic Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Interested in Bioinformatics, Genetics, and Research
+
+💻 Learning Python, AI, and Data Analysis
+
+📷 Mobile Photography Enthusiast
+
+🌱 Currently exploring Bioinformatics and Machine Learning
+
+## Skills
+
+- Python
+- Bioinformatics
+- Git & GitHub
+- Data Analysis
+- Research
+
+## Current Focus
+
+- Bioinformatics
+- Machine Learning
+- Genomics
+- Research Projects
+
+## Connect with Me
+
+📷 Instagram: @ahosan.photo
+
+---
+"Science and technology together can solve real-world problems."
